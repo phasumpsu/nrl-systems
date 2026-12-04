@@ -8,7 +8,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -430,29 +430,13 @@
         "uuid": "c4fe82d8-9c99-4598-8a7e-c87ab08d5cd6"
       }
     ],
-    "used_designators": "#PWR1-4,J1,K1,U1-5",
+    "used_designators": "#PWR1-14,J1-2,K1,U1-10",
     "variants": []
   },
   "sheets": [
     [
       "c4fe82d8-9c99-4598-8a7e-c87ab08d5cd6",
       "FiringSystem"
-    ],
-    [
-      "b7208b17-0710-4d13-ac96-92aa63ef684d",
-      "MCU"
-    ],
-    [
-      "b9520856-98b2-4310-9f82-ba7e020dfd11",
-      "RPi 4B"
-    ],
-    [
-      "13be9b80-0a2f-48ca-8061-2914d7e6c179",
-      "Relay"
-    ],
-    [
-      "271eee26-9c49-4758-b29e-dc7ef5a74d7d",
-      "Sensors"
     ]
   ],
   "text_variables": {},
